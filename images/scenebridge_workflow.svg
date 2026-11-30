@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1530" viewBox="0 0 1440 1530" role="img" aria-labelledby="title desc"><title id="title">SceneBridge: video inputs, text modelling and approved outputs</title><desc id="desc">Proposed workflow with separate media preparation, text-only Transformer inference, draft outputs, human review and approved deliverables. Only a synthetic approval gate has been implemented.</desc><defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 L9 4.5 L0 9Z" fill="#53677a"/></marker></defs><style>text{font-family:Arial,Helvetica,sans-serif;fill:#20364b}.body{font-size:22px}.small{font-size:19px;fill:#53677a}.heading{font-size:25px;font-weight:700}.label{font-size:18px;font-weight:700;letter-spacing:1.5px}.edge{fill:none;stroke:#53677a;stroke-width:2.6;stroke-linejoin:round;marker-end:url(#arrow)}</style><rect width="1440" height="1530" fill="#f4f7fb"/>
+<rect width="1440" height="135" fill="#142d45"/>
+<text x="56" y="57" class="heading" style="fill:white">SceneBridge</text>
+<text x="56" y="101" class="body" style="fill:#dce8f1">From video to reviewed meaning</text>
+<text x="1065" y="57" class="label" style="fill:#a4d7e7">FIGURE 1 / WORKFLOW</text>
+<text x="56" y="175" class="label" style="fill:#2374b5">INPUTS</text>
+<rect x="56" y="195" width="420" height="180" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="80" y="226" class="label" style="fill:#2374b5">A / MEDIA</text>
+<text x="80" y="263" class="heading">Authorised video or audio</text>
+<text x="80" y="300" class="body">Upload or permitted link</text>
+<text x="80" y="331" class="body">Select source and target languages</text>
+<rect x="510" y="195" width="420" height="180" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="534" y="226" class="label" style="fill:#2374b5">B / SUBTITLES</text>
+<text x="534" y="263" class="heading">Existing subtitle file</text>
+<text x="534" y="300" class="body">SRT / VTT with source text</text>
+<text x="534" y="331" class="body">Timecodes and speaker labels</text>
+<rect x="964" y="195" width="420" height="180" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="988" y="226" class="label" style="fill:#2374b5">C / CONTEXT</text>
+<text x="988" y="263" class="heading">Creator and reviewer evidence</text>
+<text x="988" y="300" class="body">Scene cards, glossary, region</text>
+<text x="988" y="331" class="body">Rights and access permissions</text>
+<path d="M266 375 V410" class="edge"/>
+<path d="M720 375 V410" class="edge"/>
+<path d="M1174 375 V410" class="edge"/>
+<rect x="56" y="425" width="420" height="150" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="80" y="456" class="label" style="fill:#53677a">PREPARATION</text>
+<text x="80" y="493" class="heading">Speech to checked text</text>
+<text x="80" y="530" class="body">Separate speech recognition</text>
+<text x="80" y="561" class="body">Human transcript correction</text>
+<rect x="510" y="425" width="420" height="150" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="534" y="456" class="label" style="fill:#53677a">PREPARATION</text>
+<text x="534" y="493" class="heading">Parse and check cues</text>
+<text x="534" y="530" class="body">Validate timing and speakers</text>
+<text x="534" y="561" class="body">Keep the source media linked</text>
+<rect x="964" y="425" width="420" height="150" rx="18" fill="white" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="988" y="456" class="label" style="fill:#53677a">PREPARATION</text>
+<text x="988" y="493" class="heading">Curate scene evidence</text>
+<text x="988" y="530" class="body">Assign evidence IDs and revisions</text>
+<text x="988" y="561" class="body">Keep unknown facts explicit</text>
+<path d="M266 575 V620" class="edge"/>
+<path d="M720 575 V620" class="edge"/>
+<path d="M1174 575 V620" class="edge"/>
+<rect x="56" y="635" width="1328" height="105" rx="18" fill="#e8f2fa" stroke="#bfd7ea" stroke-width="1.5"/>
+<text x="80" y="672" class="label" style="fill:#2374b5">CUE PACKAGE / THE TEXT MODEL INPUT</text>
+<text x="80" y="710" class="body">Source cue + timecodes + target language + scene evidence + glossary + constraints</text>
+<path d="M380 740 V790" class="edge"/>
+<rect x="56" y="805" width="620" height="210" rx="18" fill="#f2edfa" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="80" y="836" class="label" style="fill:#7353b6">TRANSFORMER LLM / SEE FIGURE 2</text>
+<text x="80" y="873" class="heading">Generate and challenge alternatives</text>
+<text x="80" y="910" class="body">Translation, context and review roles</text>
+<text x="80" y="941" class="body">Text-only calls; shared errors remain possible</text>
+<text x="80" y="972" class="body">No direct video or audio understanding</text>
+<path d="M676 910 H728" class="edge"/>
+<rect x="754" y="805" width="630" height="210" rx="18" fill="#f2edfa" stroke="#d9e3ec" stroke-width="1.5"/>
+<text x="778" y="836" class="label" style="fill:#7353b6">MODEL OUTPUT / STILL A DRAFT</text>
+<text x="778" y="873" class="heading">Candidate text and review notes</text>
+<text x="778" y="910" class="body">Alternatives, trade-offs, claimed evidence IDs</text>
+<text x="778" y="941" class="body">Questions, omissions and unresolved issues</text>
+<text x="778" y="972" class="body">Code must validate the output structure</text>
+<path d="M1068 1015 V1060" class="edge"/>
+<rect x="56" y="1075" width="1328" height="150" rx="18" fill="#fff4df" stroke="#dfc58f" stroke-width="1.5"/>
+<text x="80" y="1114" class="label" style="fill:#a66b11">HUMAN DECISION + PROGRAMMATIC GATE</text>
+<text x="80" y="1155" class="body">A qualified reviewer checks the scene, source, timing and meaning; may edit or withhold approval.</text>
+<text x="80" y="1194" class="body">The synthetic code example checks evidence, unresolved issues and approval freshness.</text>
+<path d="M720 1225 V1270" class="edge"/>
+<text x="56" y="1288" class="label" style="fill:#16775f">APPROVED DELIVERABLES / PROPOSED EXPORTS</text>
+<rect x="56" y="1310" width="305" height="105" rx="18" fill="#e9f5ef" stroke="#bedccf" stroke-width="1.5"/>
+<text x="74" y="1350" class="heading" style="fill:#16775f">SRT / VTT</text>
+<text x="74" y="1385" class="small">Timed target-language cues</text>
+<rect x="397" y="1310" width="305" height="105" rx="18" fill="#e9f5ef" stroke="#bedccf" stroke-width="1.5"/>
+<text x="415" y="1350" class="heading" style="fill:#16775f">Subtitled video</text>
+<text x="415" y="1385" class="small">Checked picture / sound sync</text>
+<rect x="738" y="1310" width="305" height="105" rx="18" fill="#e9f5ef" stroke="#bedccf" stroke-width="1.5"/>
+<text x="756" y="1350" class="heading" style="fill:#16775f">Learning cards</text>
+<text x="756" y="1385" class="small">Approved cultural explanations</text>
+<rect x="1079" y="1310" width="305" height="105" rx="18" fill="#e9f5ef" stroke="#bedccf" stroke-width="1.5"/>
+<text x="1097" y="1350" class="heading" style="fill:#16775f">Provenance</text>
+<text x="1097" y="1385" class="small">Evidence and reviewer record</text>
+<text x="56" y="1460" class="small">A source or context change reopens review. Optional dubbing needs licensed voices and separate timing checks.</text>
+<text x="56" y="1494" class="small">Proposed workflow. The audience pilot would test how viewers understand the subtitles.</text>
+</svg>
